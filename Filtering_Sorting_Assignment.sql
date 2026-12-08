@@ -57,4 +57,4 @@ WHERE Department <> 'HR';
 -- Q8: Get all employees hired between 2019 and 2022, ordered by HireDate.
 SELECT * FROM Employees
 WHERE HireDate BETWEEN '2019-01-01' AND '2022-12-31'
-ORDER BY HireDate ASC;
+ORDER BY HireDate ASC, EmpID;
